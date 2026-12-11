@@ -1,56 +1,58 @@
-document.addEventListener('DOMContentLoaded', () => {
-    const sidebar = document.getElementById('yearSidebar');
-    const sidebarToggle = document.getElementById('sidebarToggle');
-    const toggleIcon = document.getElementById('toggleIcon');
-    const yearButtons = document.querySelectorAll('.year-btn');
-    const magazineViewer = document.getElementById('magazineViewer');
+document.addEventListener("DOMContentLoaded", () => {
+    const yearButtons = document.querySelectorAll(".year-btn");
+    const subtitle = document.getElementById("editionSubtitle");
+    const sidebar = document.getElementById("yearSidebar");
+    const sidebarToggle = document.getElementById("sidebarToggle");
+    const toggleIcon = document.getElementById("toggleIcon");
+    const magazineViewer = document.getElementById("magazineViewer");
 
-    // Toggle sidebar collapse/expand
-    sidebarToggle.addEventListener('click', () => {
-        sidebar.classList.toggle('collapsed');
-        if (sidebar.classList.contains('collapsed')) {
-            toggleIcon.className = "fa-solid fa-chevron-left";
-        } else {
-            toggleIcon.className = "fa-solid fa-chevron-right";
+    // Correct URLs mapped to the correct years
+    const editions = {
+        "2025": { 
+            title: "2025–26 Edition", 
+            iframeSrc: "https://heyzine.com/flip-book/189c99ddff.html" 
+        },
+        "2024": { 
+            title: "2024 Edition", 
+            iframeSrc: "https://heyzine.com/flip-book/5d223b1a27.html" 
         }
-    });
+    };
 
-    // Switch magazine publication source via iframe when clicking years
-    yearButtons.forEach(btn => {
-        btn.addEventListener('click', function() {
-            // Remove active class from all
-            yearButtons.forEach(b => b.classList.remove('active'));
-            // Add to clicked button
-            this.classList.add('active');
+    let currentEdition = "2025";
 
-            // Update iframe src to target edition link
-            const newSrc = this.getAttribute('data-src');
-            if (newSrc) {
-                magazineViewer.src = newSrc;
+    // Sidebar Toggle
+    if (sidebarToggle && sidebar) {
+        sidebarToggle.addEventListener("click", () => {
+            sidebar.classList.toggle("collapsed");
+            const collapsed = sidebar.classList.contains("collapsed");
+            if (toggleIcon) toggleIcon.className = collapsed ? "fa-solid fa-chevron-right" : "fa-solid fa-chevron-left";
+        });
+    }
+
+    // Edition Switching Logic
+    yearButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const editionKey = button.dataset.edition;
+            if (editionKey === currentEdition) return;
+
+            currentEdition = editionKey;
+            
+            // Update subtitle
+            if (subtitle) subtitle.textContent = editions[editionKey].title;
+
+            // Update active class
+            yearButtons.forEach(btn => btn.classList.toggle("active", btn.dataset.edition === editionKey));
+
+            // Swap the Iframe source to load the correct edition
+            if (magazineViewer) {
+                magazineViewer.src = editions[editionKey].iframeSrc;
+            }
+            
+            // Auto-close sidebar on mobile when an edition is selected
+            if (window.innerWidth <= 900 && sidebar && !sidebar.classList.contains("collapsed")) {
+                sidebar.classList.add("collapsed");
+                if (toggleIcon) toggleIcon.className = "fa-solid fa-chevron-right";
             }
         });
     });
-    // --- Mobile Navigation Menu ---
-    const openMenu = document.getElementById('open-menu');
-    const closeMenu = document.getElementById('close-menu');
-    const navLinks = document.getElementById('nav-links');
-
-    if (openMenu && closeMenu && navLinks) {
-        // Open menu
-        openMenu.addEventListener('click', () => {
-            navLinks.classList.add('active');
-        });
-
-        // Close menu
-        closeMenu.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-        });
-
-        // Auto-close menu when a link is clicked
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-            });
-        });
-    }
 });
