@@ -19,7 +19,7 @@
 <body>
 
     <header class="navbar">
-        <a href="../home/index.html" class="logo-link">
+        <a href="../index.html" class="logo-link">
             <img src="../static/ieeee.png" alt="IEEE PCE Logo" class="logo" />
         </a>
         <ul class="nav-links" id="nav-links">
@@ -49,36 +49,37 @@
         </section>
 
         <div class="jumbotron-container">
-            <div class="slideshow-container">
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow1.jpeg"></div>
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow2.jpeg"></div>
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow3.jpeg"></div>
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow4.jpeg"></div>
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow5.jpeg"></div>
-                <div class="mySlides fade"><img src="../static/Slideshow/Slideshow6.jpeg"></div>
-                
-                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            <div class="slideshow-container" id="slideshowContainer">
+                <div class="slideshow-slides" id="slideshowSlides">
+                    <div class="mySlides fade" style="display: block;">
+                        <div class="slideshow-placeholder" role="img" aria-label="IEEE PCE Council 2026–27 group photograph coming soon">
+                            <span class="placeholder-tag">// COUNCIL_ARCHIVE: 2026–27</span>
+                            <h3>IEEE PCE Council 2026–27</h3>
+                            <p>Official group photograph will be updated soon</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="prev" role="button" tabindex="0" aria-label="Previous slide" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" role="button" tabindex="0" aria-label="Next slide" onclick="plusSlides(1)">&#10095;</a>
             </div>
-            <div class="slide-indicators">
-                <span class="slide-line" onclick="currentSlide(1)"></span>
-                <span class="slide-line" onclick="currentSlide(2)"></span>
-                <span class="slide-line" onclick="currentSlide(3)"></span>
-                <span class="slide-line" onclick="currentSlide(4)"></span>
-                <span class="slide-line" onclick="currentSlide(5)"></span>
-                <span class="slide-line" onclick="currentSlide(6)"></span>
+            <div class="slide-indicators" id="slideIndicators">
+                <span class="slide-line active" onclick="currentSlide(1)"></span>
             </div>
         </div>
 
         <div class="year-toggle-wrapper">
-            <div class="toggle-track">
+            <div class="toggle-track" role="tablist" aria-label="Council academic year editions" style="--active-index: 0;">
                 <div class="toggle-slider"></div>
-                <button class="toggle-btn active" onclick="switchTeam('2025', this)">2025–26</button>
-                <button class="toggle-btn" onclick="switchTeam('2024', this)">2024–25</button>
+                <button class="toggle-btn active" type="button" role="tab" aria-selected="true" data-year="2026" onclick="switchTeam('2026', this)">2026–27</button>
+                <button class="toggle-btn" type="button" role="tab" aria-selected="false" data-year="2025" onclick="switchTeam('2025', this)">2025–26</button>
+                <button class="toggle-btn" type="button" role="tab" aria-selected="false" data-year="2024" onclick="switchTeam('2024', this)">2024–25</button>
             </div>
         </div>
 
-        <div id="team2025" class="roster-grid active-roster">
+        <div id="team2026" class="roster-edition active-roster" role="tabpanel" aria-label="IEEE PCE Council 2026–27"></div>
+
+        <div id="team2025" class="roster-grid" role="tabpanel" aria-label="IEEE PCE Council 2025–26">
             <div class="cyber-badge has-link"><div class="badge-img"><img src="../static/team25/img (3).JPG" alt="Rutvik Magarde" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/rutvik-magarde-04aa8428b" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Rutvik Magarde</h3><span class="role">Chairperson</span></div></div>
             <div class="cyber-badge has-link"><div class="badge-img"><img src="../static/team25/img (13).JPG" alt="Swastik Thanekar" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/swastik-thanekar" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Swastik Thanekar</h3><span class="role">Vice Chairperson</span></div></div>
             <div class="cyber-badge has-link"><div class="badge-img"><img src="../static/team25/img (23).JPG" alt="Anushka Pawar" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/anushka-pawar-9a6b42366" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Anushka Pawar</h3><span class="role">Secretary</span></div></div>
@@ -107,7 +108,7 @@
             <div class="cyber-badge has-link"><div class="badge-img"><img src="../static/team25/img (11).JPG" alt="Ruchi Pawar" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/ruchi-pawar-a51bb5280" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Ruchi Pawar</h3><span class="role">Extreme Ambassador</span></div></div>
         </div>
 
-        <div id="team2024" class="roster-grid">
+        <div id="team2024" class="roster-grid" role="tabpanel" aria-label="IEEE PCE Council 2024–25">
             <div class="cyber-badge"><div class="badge-img"><img src="../static/team24/1.jpeg" alt="Abhijith Nair" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/abhijith-nair-1b6893220/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Abhijith Nair</h3><span class="role">Chairperson</span></div></div>
             <div class="cyber-badge"><div class="badge-img"><img src="../static/team24/2.jpeg" alt="Janhavi Soni" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/janhavi-soni-9a8991218/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Janhavi Soni</h3><span class="role">Vice Chairperson</span></div></div>
             <div class="cyber-badge"><div class="badge-img"><img src="../static/team24/3.jpeg" alt="Parth Yadav" loading="lazy"><div class="badge-overlay"><a href="https://www.linkedin.com/in/parth-yadav-5b68bb228/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a></div></div><div class="badge-info"><h3>Parth Yadav</h3><span class="role">Secretary</span></div></div>
@@ -141,6 +142,7 @@
     </footer>
 
     <script src="../home/script.js"></script>
+    <script src="../council/council-data.js"></script>
     <script src="../council/council.js"></script>
 </body>
 </html>
