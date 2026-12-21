@@ -30,8 +30,8 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Jahnvi Kadam",
             designation: "Vice Chairperson",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/janhavi-kadam.jpg",
+            linkedin: "https://www.linkedin.com/in/janhavi-kadam-a35bb3383"
           },
           {
             name: "Vishwaneel Vhatkar",
@@ -42,8 +42,8 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Sarthak Singh",
             designation: "Vice Secretary",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/sarthak-singh.jpg",
+            linkedin: "https://linkedin.com/in/sarthak-singh-55354433b"
           },
           {
             name: "Suhani Chandel",
@@ -54,8 +54,8 @@ window.COUNCIL_EDITIONS = {
           {
             name: "ShyamKrishna R",
             designation: "Joint Treasurer",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/shyamkrishna-r.jpg",
+            linkedin: "https://www.linkedin.com/in/shyamkrishna-r-49969336b"
           }
         ]
       },
@@ -73,14 +73,14 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Kirti Nair",
             designation: "Joint Technical Head",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/kirti-nair.jpg",
+            linkedin: "https://www.linkedin.com/in/kirti-nair-4909553b7"
           },
           {
             name: "Harmeet Kaur",
             designation: "Webmaster",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/harmeet-sandhu.jpg",
+            linkedin: "https://www.linkedin.com/in/harmeet-kaur-sandhu-a0510b3a1"
           }
         ]
       },
@@ -98,7 +98,7 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Swapnil Gaikwad",
             designation: "Joint Content Head",
-            photo: null,
+            photo: "../static/team26/swapnil-gaikwad.jpg",
             linkedin: ""
           }
         ]
@@ -117,8 +117,8 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Siddhesh Shinde",
             designation: "Joint Events Head",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/siddhesh-shinde.jpg",
+            linkedin: "https://www.linkedin.com/in/siddhesh-shinde-063b35432"
           }
         ]
       },
@@ -130,13 +130,13 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Aadhya Shetty",
             designation: "Publicity Head",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/aadhya-shetty.jpg",
+            linkedin: "https://www.linkedin.com/in/adhya-shetty2007"
           },
           {
             name: "Daksh Kale",
             designation: "Joint Publicity Head",
-            photo: null,
+            photo: "../static/team26/daksh-kale.jpg",
             linkedin: ""
           }
         ]
@@ -155,8 +155,8 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Jagriti Prasad",
             designation: "Joint Graphics Head",
-            photo: null,
-            linkedin: ""
+            photo: "../static/team26/jagriti-prasad.jpg",
+            linkedin: "https://www.linkedin.com/in/jagriti-prasad"
           }
         ]
       },
@@ -168,12 +168,6 @@ window.COUNCIL_EDITIONS = {
           {
             name: "Vikas Maharana",
             designation: "SMC Head",
-            photo: null,
-            linkedin: ""
-          },
-          {
-            name: "Anika Shetty",
-            designation: "Joint SMC Head",
             photo: null,
             linkedin: ""
           }
@@ -189,6 +183,12 @@ window.COUNCIL_EDITIONS = {
             designation: "Extreme Ambassador",
             photo: null,
             linkedin: ""
+          },
+          {
+            name: "Ishwari Chaudhri",
+            designation: "",
+            photo: "../static/team26/ishwari-chaudhri.jpg",
+            linkedin: "https://www.linkedin.com/in/ishwari-chaudhari-7b5874406"
           }
         ]
       }
