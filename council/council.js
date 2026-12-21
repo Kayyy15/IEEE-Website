@@ -77,13 +77,14 @@ function createMemberCard(member) {
 
   const nameEl = document.createElement("h3");
   nameEl.textContent = member.name;
-
-  const roleEl = document.createElement("span");
-  roleEl.className = "role";
-  roleEl.textContent = member.designation;
-
   info.appendChild(nameEl);
-  info.appendChild(roleEl);
+
+  if (member.designation && member.designation.trim()) {
+    const roleEl = document.createElement("span");
+    roleEl.className = "role";
+    roleEl.textContent = member.designation;
+    info.appendChild(roleEl);
+  }
 
   card.appendChild(imgBox);
   card.appendChild(info);
