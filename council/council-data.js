@@ -77,7 +77,7 @@ window.COUNCIL_EDITIONS = {
             linkedin: "https://www.linkedin.com/in/kirti-nair-4909553b7"
           },
           {
-            name: "Harmeet Kaur",
+            name: "Harmeet Sandhu",
             designation: "Webmaster",
             photo: "../static/team26/harmeet-sandhu.jpg",
             linkedin: "https://www.linkedin.com/in/harmeet-kaur-sandhu-a0510b3a1"
